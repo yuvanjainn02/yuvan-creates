@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="uploads/favicon.svg">
+<title>Video Editor for D2C Brands & Creators in India · Reels to Films | Yuvan Creates</title>
+<meta name="description" content="Video editor in India for D2C brands, startups and creators. Reels, ads, brand films and long-form edits that keep viewers watching from second one.">
+<link rel="canonical" href="https://yuvancreates.com/video-editing">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Yuvan">
+<meta name="geo.region" content="IN">
+<meta name="geo.placename" content="India">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yuvan Creates">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Video Editor for D2C Brands & Creators in India · Reels to Films | Yuvan Creates">
+<meta property="og:description" content="Video editor in India for D2C brands, startups and creators. Reels, ads, brand films and long-form edits that keep viewers watching from second one.">
+<meta property="og:url" content="https://yuvancreates.com/video-editing">
+<meta property="og:image" content="https://yuvancreates.com/uploads/photo-1784128669071.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Video Editor for D2C Brands & Creators in India · Reels to Films | Yuvan Creates">
+<meta name="twitter:description" content="Video editor in India for D2C brands, startups and creators. Reels, ads, brand films and long-form edits that keep viewers watching from second one.">
+<meta name="twitter:image" content="https://yuvancreates.com/uploads/photo-1784128669071.jpeg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://yuvancreates.com/video-editing#service","serviceType":"Video Editing","name":"Video Editing","description":"Short-form and long-form video editing for D2C brands, startups and creators, from reels and ads to brand films and documentaries.","url":"https://yuvancreates.com/video-editing","provider":{"@type":"ProfessionalService","name":"Yuvan Creates","url":"https://yuvancreates.com","@id":"https://yuvancreates.com/#org"},"areaServed":["IN","Worldwide"],"audience":{"@type":"Audience","audienceType":"D2C brands, startups, founders and local businesses"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://yuvancreates.com/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://yuvancreates.com/services"},{"@type":"ListItem","position":3,"name":"Video Editing","item":"https://yuvancreates.com/video-editing"}]},{"@type":"Person","@id":"https://yuvancreates.com/#yuvan","name":"Yuvan","jobTitle":"Independent Designer","description":"Freelance web designer, video editor, content strategist and SEO+GEO consultant based in India.","url":"https://yuvancreates.com","image":"https://yuvancreates.com/uploads/photo-1784128669071.jpeg","sameAs":["https://www.linkedin.com/in/yuvancreates","https://www.youtube.com/@yuvancreates","https://www.instagram.com/yuvancreates","https://www.behance.net/yuvancreates"],"knowsAbout":["Web Design","Video Editing","Content Strategy","SEO","Generative Engine Optimization","GEO"],"worksFor":{"@id":"https://yuvancreates.com/#org"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,900&amp;family=Gochi+Hand&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/shared.css">
+<script src="assets/shared.js" defer></script>
+<style>
+[hidden] { display:none !important; }
+@media (max-width:340px) { .yc-nav { padding-inline:8px; gap:5px; } .yc-nav-links { gap:6px; font-size:10px; } }
+
+#vidWrap { background:#ECEBE4; position:relative; height:420vh; color:#0D0D0D; }
+.vw-sticky { position:sticky; top:0; height:100vh; overflow:hidden; isolation:isolate; }
+.vw-kicker { position:absolute; top:0; left:0; right:0; padding-top:84px; margin:12px 0 0; text-align:center; font-size:12px; letter-spacing:.32em; font-weight:800; color:#595953; z-index:4; pointer-events:none; }
+#vidStage { position:absolute; inset:0; perspective:1400px; perspective-origin:42% 46%; transform-style:preserve-3d; }
+.vw-card { position:absolute; left:43%; top:48%; width:min(57vw,820px); aspect-ratio:16/10; border:0; padding:0; border-radius:14px; overflow:hidden; background:#d7d4cb; color:#0D0D0D; text-align:left; cursor:pointer; box-shadow:0 24px 64px #0D0D0D40; transform:translate(-50%,-50%); touch-action:pan-y; will-change:transform,opacity; }
+.vw-card:not(:first-child) { visibility:hidden; }
+.vw-card img, .vw-card video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.vw-card video { opacity:0; }
+.vw-card video.is-playing { opacity:1; }
+.vw-card::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 56%,#0D0D0D80); pointer-events:none; }
+.vw-play { position:absolute; z-index:1; left:50%; top:50%; transform:translate(-50%,-50%); width:72px; height:72px; border-radius:50%; background:#F5F1E8; display:grid; place-items:center; transition:background .2s,color .2s,transform .2s; }
+.vw-card:hover .vw-play, .vw-card:focus-visible .vw-play { background:#FF3A2F; color:#fff; transform:translate(-50%,-50%) scale(1.06); }
+.vw-badge { position:absolute; z-index:1; bottom:16px; left:16px; max-width:calc(100% - 32px); background:#F5F1E8; color:#0D0D0D; border-radius:999px; padding:10px 16px; font-weight:800; font-size:clamp(11px,1.1vw,15px); }
+.vw-lockup { position:absolute; z-index:5; right:5vw; bottom:21vh; max-width:24vw; text-align:right; }
+.vw-lockup h1 { font-size:clamp(50px,7vw,108px); line-height:.82; letter-spacing:-.065em; font-weight:900; margin:0; }
+.vw-lockup p { font-size:clamp(14px,1.25vw,18px); color:#50504b; font-weight:600; line-height:1.45; max-width:260px; margin:18px 0 18px auto; }
+.vw-tools { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px; align-items:center; }
+.vw-counter, .vw-jump { display:inline-flex; align-items:center; border:1px solid #0D0D0D; border-radius:999px; padding:8px 12px; font-size:12px; font-weight:800; white-space:nowrap; }
+.vw-counter { background:#0D0D0D; color:#F5F1E8; font-variant-numeric:tabular-nums; }
+.vw-jump:hover { background:#FF3A2F; border-color:#FF3A2F; color:#fff; }
+.vw-switcher { display:flex; justify-content:flex-end; flex-wrap:wrap; gap:5px; margin-top:12px; }
+.vw-switcher button { border:1px solid #0D0D0D30; border-radius:999px; background:transparent; color:#0D0D0D; font:700 11px Archivo,sans-serif; min-width:30px; min-height:30px; cursor:pointer; }
+.vw-switcher button:hover, .vw-switcher button[aria-pressed="true"] { background:#FF3A2F; color:#0D0D0D; border-color:#FF3A2F; }
+.cut-gallery { background:#ECEBE4; color:#0D0D0D; padding:10vh 5vw 12vh; scroll-margin-top:84px; border-top:1px solid #0D0D0D25; }
+.cut-heading { display:flex; align-items:end; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:32px; }
+.cut-kicker { font-size:12px; letter-spacing:.25em; font-weight:800; }
+.cut-heading h2 { margin:0; font-size:clamp(42px,6vw,90px); letter-spacing:-.06em; line-height:.95; }
+.cut-heading h2 span { color:#FF3A2F; }
+.cut-heading > p { color:#595953; font-weight:600; }
+.cut-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px 18px; }
+.cut-card { border:0; background:transparent; color:inherit; text-align:left; padding:0; cursor:pointer; font-family:inherit; min-width:0; }
+.cut-thumb { display:block; position:relative; aspect-ratio:16/10; border-radius:10px; overflow:hidden; background:#d7d4cb; }
+.cut-thumb img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .25s; }
+.cut-play { position:absolute; right:10px; bottom:10px; width:40px; height:40px; background:#F5F1E8; border-radius:50%; display:grid; place-items:center; transition:background .2s,color .2s; }
+.cut-card:hover .cut-thumb img { transform:scale(1.04); }
+.cut-card:hover .cut-play { background:#FF3A2F; color:#fff; }
+.cut-label { display:block; margin-top:10px; font-weight:800; line-height:1.35; font-size:clamp(12px,1.2vw,16px); }
+.cut-label > span { color:#a3231b; margin-right:6px; font-variant-numeric:tabular-nums; }
+.vw-footer { background:#0D0D0D; padding:12vh 6vw; text-align:center; display:flex; align-items:center; flex-direction:column; gap:24px; }
+.vw-footer h2 { font-size:clamp(34px,5vw,76px); letter-spacing:-.035em; line-height:1.05; margin:0; max-width:850px; }
+.vw-footer em { color:#FF3A2F; font-style:normal; }
+.vw-cta { background:#F5F1E8; color:#0D0D0D; border-radius:999px; padding:18px 36px; font-weight:800; font-size:20px; }
+.vw-cta:hover { background:#FF3A2F; color:#fff; }
+.vw-back { color:#F5F1E88c; font-weight:600; font-size:14px; }
+#reelModal { border:0; padding:0; background:transparent; color:#F5F1E8; width:min(92vw,1050px); max-width:none; max-height:94vh; overflow:auto; }
+#reelModal::backdrop { background:rgba(9,9,9,.985); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); }
+body:has(#reelModal[open]) .yc-float-wa { opacity:0; pointer-events:none; }
+.reel-modal-inner { display:flex; flex-direction:column; gap:12px; align-items:center; }
+.reel-modal-head, .reel-modal-nav { display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; font-weight:800; font-size:14px; }
+.reel-close, .reel-modal-nav button { border:1px solid #F5F1E855; background:#ffffff10; color:#F5F1E8; cursor:pointer; border-radius:999px; padding:10px 16px; font:700 13px Archivo,sans-serif; }
+.reel-close { flex:0 0 44px; height:44px; padding:0; font-size:20px; }
+.reel-close:hover, .reel-modal-nav button:hover { background:#FF3A2F; border-color:#FF3A2F; }
+#reelModalVideo { display:block; width:auto; max-width:100%; max-height:74vh; height:auto; border-radius:12px; background:#d7d4cb; }
+@media (max-width:1024px) {
+  .cut-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #vidWrap { height:340vh; }
+  #vidStage { perspective-origin:50% 38%; }
+  .vw-card { left:50%; top:37%; width:min(76vw,580px); }
+  .vw-lockup { left:6vw; right:6vw; bottom:10vh; max-width:min(86vw,520px); text-align:left; }
+  .vw-lockup h1 { font-size:clamp(44px,9vw,76px); line-height:.88; }
+  .vw-lockup h1 br { display:none; }
+  .vw-lockup p { margin:10px 0; max-width:420px; }
+  .vw-tools, .vw-switcher { justify-content:flex-start; }
+}
+@media (max-width:640px) {
+  #vidWrap { height:320vh; }
+  .vw-kicker { margin:0; font-size:10px; letter-spacing:.22em; }
+  #vidStage { perspective-origin:50% 39%; }
+  .vw-card { left:50%; top:37%; width:85vw; }
+  .vw-lockup { left:6vw; right:auto; bottom:15vh; max-width:min(82vw,360px); text-align:left; }
+  .vw-lockup h1 { font-size:clamp(44px,12vw,70px); line-height:.9; }
+  .vw-lockup h1 br { display:none; }
+  .vw-lockup p { margin:10px 0; max-width:240px; }
+  .vw-tools, .vw-switcher { justify-content:flex-start; }
+  .vw-switcher { max-width:260px; }
+  .vw-card .vw-badge { padding:7px 10px; bottom:10px; left:10px; }
+  .cut-grid { gap:18px 12px; }
+  .cut-gallery { padding:7vh 5vw 12vh; }
+  .reel-modal-nav button { padding:10px; font-size:12px; }
+}
+@media (max-width:640px) and (max-height:650px) {
+  .vw-card { top:35%; width:min(78vw,440px); }
+  .vw-lockup { bottom:12vh; max-width:72vw; }
+  .vw-switcher { max-width:230px; }
+  .vw-switcher button { min-width:26px; min-height:28px; }
+  .vw-lockup p { margin:6px 0; }
+}
+
+</style>
+</head>
+<body>
+<nav class="yc-nav" aria-label="Main navigation">
+  <a href="index.html#top" class="yc-nav-logo" aria-label="Yuvan Creates Home"><svg viewBox="0 0 100 100" width="44" height="44">
+      <circle cx="50" cy="62" r="34" fill="#E8B88A"></circle>
+      <circle cx="30" cy="30" r="13" fill="#1A1A1A"></circle><circle cx="46" cy="22" r="14" fill="#1A1A1A"></circle><circle cx="63" cy="26" r="13" fill="#1A1A1A"></circle><circle cx="75" cy="38" r="11" fill="#1A1A1A"></circle><circle cx="21" cy="42" r="10" fill="#1A1A1A"></circle>
+      <circle cx="38" cy="60" r="4" fill="#1A1A1A"></circle><circle cx="62" cy="60" r="4" fill="#1A1A1A"></circle>
+      <circle cx="50" cy="76" r="5" fill="#1A1A1A"></circle>
+    </svg></a>
+  <div class="yc-nav-links">
+    <a href="index.html#top">HOME</a>
+    <a href="services.html" class="is-active" aria-current="page">SERVICES</a>
+    <a href="index.html#story">MY STORY</a>
+    <a href="index.html#faq">FAQ</a>
+  </div>
+  <a href="services.html" class="yc-nav-close" aria-label="Back to services"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"></path></svg></a>
+</nav>
+<a class="yc-float-wa" href="https://wa.me/919611467948?text=Hi%20Yuvan%2C%20I%20saw%20your%20site" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.15-1.7-.84-2-.94-.26-.1-.45-.15-.64.15-.19.29-.74.94-.9 1.13-.17.19-.33.21-.62.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.75-1.64-2.05-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.5.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.08-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49l-.55-.01c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.02 2.76 1.17 2.95c.15.19 2.02 3.08 4.9 4.32.68.29 1.22.47 1.63.6.69.22 1.31.19 1.8.12.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34zM12 2a10 10 0 0 0-8.6 15.06L2 22l5.06-1.33A10 10 0 1 0 12 2z"></path></svg>
+</a>
+
+
+<main>
+  <section id="vidWrap" aria-labelledby="reelTitle">
+    <div class="vw-sticky">
+      <p class="vw-kicker">SCROLL · THE REEL FLIES BY</p>
+      <div id="vidStage">
+      <button type="button" class="vw-card" data-reel="0" aria-label="Play Matcha Rave · Brand Reel">
+        <img src="uploads/posters/07-sipp-video.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/07-sipp-video.webp" data-src="uploads/sipp%20video.mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">Matcha Rave · Brand Reel</span>
+      </button>
+      <button type="button" class="vw-card" data-reel="1" aria-label="Play Jazz House · Cultural Film">
+        <img src="uploads/posters/08-turns-out-the-best-jazz-clubs-have-couch.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/08-turns-out-the-best-jazz-clubs-have-couch.webp" data-src="uploads/turns%20out%20the%20best%20jazz%20clubs%20have%20coucheshouse%20concert,%20jazz%20house,%20jazz%20night,%20live%20jazz,%20live.mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">Jazz House · Cultural Film</span>
+      </button>
+      <button type="button" class="vw-card" data-reel="2" aria-label="Play Mealio · Creator Short">
+        <img src="uploads/posters/05-broke-meal-video-1.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/05-broke-meal-video-1.webp" data-src="uploads/broke%20meal%20video%20(1).mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">Mealio · Creator Short</span>
+      </button>
+      <button type="button" class="vw-card" data-reel="3" aria-label="Play Social Edit · Fast Cut">
+        <img src="uploads/posters/02-savevid-net-aqn2znhdee6l81isdgj1owvqr05h.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/02-savevid-net-aqn2znhdee6l81isdgj1owvqr05h.webp" data-src="uploads/SaveVid.Net_AQN2ZNhdee6l81iSdgJ1oWVQr05hucHKnegFZ9RfNRbJFwkQOjtuhTIL--loRRnxfoJnWH-ThVTqKO4Qa94E8ekcKg2Kc08JLGdFhgA.mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">Social Edit · Fast Cut</span>
+      </button>
+      <button type="button" class="vw-card" data-reel="4" aria-label="Play Commercial Spot · Cut">
+        <img src="uploads/posters/03-savevid-net-aqnustvezypiepzyenoy9bo330ig.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/03-savevid-net-aqnustvezypiepzyenoy9bo330ig.webp" data-src="uploads/SaveVid.Net_AQNUsTVEzypiEpZYEnoy9bO330iGQ-E7OyS4_wy5NpK-portF8hC1f3Zxy74NHxRABPGYDxQdsvcBre_ZSq2aFNCCJ_nBbl8WuAC1yM.mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">Commercial Spot · Cut</span>
+      </button>
+      <button type="button" class="vw-card" data-reel="5" aria-label="Play Campaign Reel · Motion">
+        <img src="uploads/posters/04-savevid-net-aqp-le3bm3dysb1ovyr1etoekxkw.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/04-savevid-net-aqp-le3bm3dysb1ovyr1etoekxkw.webp" data-src="uploads/SaveVid.Net_AQP-lE3Bm3dYsB1OVyr1etOEKXKwWvphi3H9lypdOg6uxssBBjmUJvXmh9WRnTNgcbXDiYrVutjlQS2LQxqsfHNf7carUrPt5CbsJeE.mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">Campaign Reel · Motion</span>
+      </button>
+      <button type="button" class="vw-card" data-reel="6" aria-label="Play E-Sharp Band · Music Cut">
+        <img src="uploads/posters/01-e-sharp-band.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/01-e-sharp-band.webp" data-src="uploads/E-Sharp%20Band.mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">E-Sharp Band · Music Cut</span>
+      </button>
+      <button type="button" class="vw-card" data-reel="7" aria-label="Play Hackathon · Event Film">
+        <img src="uploads/posters/06-making-hackathons-cool-again.webp" loading="eager" alt="" draggable="false">
+        <video preload="none" poster="uploads/posters/06-making-hackathons-cool-again.webp" data-src="uploads/making%20hackathons%20cool%20again!.mp4" muted loop playsinline aria-hidden="true"></video>
+        <span class="vw-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="vw-badge">Hackathon · Event Film</span>
+      </button>
+      </div>
+      <div class="vw-lockup">
+        <h1 id="reelTitle">The<br> Reel</h1>
+        <p>8 recent edits. Reels, films &amp; everything between.</p>
+        <div class="vw-tools"><span id="vwCounter" class="vw-counter">01 / 08</span><a class="vw-jump" href="#allCuts">Jump to an edit ↓</a></div>
+        <div class="vw-switcher" aria-label="Choose an edit">
+          <button type="button" data-jump="0" aria-label="Jump to Matcha Rave · Brand Reel" aria-pressed="true">01</button>
+<button type="button" data-jump="1" aria-label="Jump to Jazz House · Cultural Film" aria-pressed="false">02</button>
+<button type="button" data-jump="2" aria-label="Jump to Mealio · Creator Short" aria-pressed="false">03</button>
+<button type="button" data-jump="3" aria-label="Jump to Social Edit · Fast Cut" aria-pressed="false">04</button>
+<button type="button" data-jump="4" aria-label="Jump to Commercial Spot · Cut" aria-pressed="false">05</button>
+<button type="button" data-jump="5" aria-label="Jump to Campaign Reel · Motion" aria-pressed="false">06</button>
+<button type="button" data-jump="6" aria-label="Jump to E-Sharp Band · Music Cut" aria-pressed="false">07</button>
+<button type="button" data-jump="7" aria-label="Jump to Hackathon · Event Film" aria-pressed="false">08</button>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="allCuts" class="cut-gallery" aria-labelledby="cutTitle">
+    <div class="cut-heading"><div><p class="cut-kicker">THE COLLECTION · 01 TO 08</p><h2 id="cutTitle">All 8 Cuts<span>.</span></h2></div><p>Pick a cut. Turn up the sound.</p></div>
+    <div class="cut-grid">
+      <button type="button" class="cut-card" data-reel="0" aria-label="Play Matcha Rave · Brand Reel">
+        <span class="cut-thumb"><img src="uploads/posters/07-sipp-video.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>01</span> Matcha Rave · Brand Reel</span>
+      </button>
+      <button type="button" class="cut-card" data-reel="1" aria-label="Play Jazz House · Cultural Film">
+        <span class="cut-thumb"><img src="uploads/posters/08-turns-out-the-best-jazz-clubs-have-couch.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>02</span> Jazz House · Cultural Film</span>
+      </button>
+      <button type="button" class="cut-card" data-reel="2" aria-label="Play Mealio · Creator Short">
+        <span class="cut-thumb"><img src="uploads/posters/05-broke-meal-video-1.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>03</span> Mealio · Creator Short</span>
+      </button>
+      <button type="button" class="cut-card" data-reel="3" aria-label="Play Social Edit · Fast Cut">
+        <span class="cut-thumb"><img src="uploads/posters/02-savevid-net-aqn2znhdee6l81isdgj1owvqr05h.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>04</span> Social Edit · Fast Cut</span>
+      </button>
+      <button type="button" class="cut-card" data-reel="4" aria-label="Play Commercial Spot · Cut">
+        <span class="cut-thumb"><img src="uploads/posters/03-savevid-net-aqnustvezypiepzyenoy9bo330ig.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>05</span> Commercial Spot · Cut</span>
+      </button>
+      <button type="button" class="cut-card" data-reel="5" aria-label="Play Campaign Reel · Motion">
+        <span class="cut-thumb"><img src="uploads/posters/04-savevid-net-aqp-le3bm3dysb1ovyr1etoekxkw.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>06</span> Campaign Reel · Motion</span>
+      </button>
+      <button type="button" class="cut-card" data-reel="6" aria-label="Play E-Sharp Band · Music Cut">
+        <span class="cut-thumb"><img src="uploads/posters/01-e-sharp-band.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>07</span> E-Sharp Band · Music Cut</span>
+      </button>
+      <button type="button" class="cut-card" data-reel="7" aria-label="Play Hackathon · Event Film">
+        <span class="cut-thumb"><img src="uploads/posters/06-making-hackathons-cool-again.webp" loading="eager" alt=""><span class="cut-play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></span>
+        <span class="cut-label"><span>08</span> Hackathon · Event Film</span>
+      </button>
+    </div>
+  </section>
+</main>
+<footer class="vw-footer">
+  <h2>Got footage? I'll make it <em>unskippable.</em></h2>
+  <a class="vw-cta" href="index.html#connect">Start a project →</a>
+  <a class="vw-back" href="services.html">← Back to services</a>
+</footer>
+<dialog id="reelModal" aria-labelledby="reelModalTitle">
+  <div class="reel-modal-inner">
+    <div class="reel-modal-head"><span id="reelModalTitle"></span><button type="button" class="reel-close" aria-label="Close reel">✕</button></div>
+    <video id="reelModalVideo" preload="none" playsinline controls></video>
+    <div class="reel-modal-nav"><button type="button" id="reelPrev">← Previous reel</button><span id="reelModalCount"></span><button type="button" id="reelNext">Next reel →</button></div>
+  </div>
+</dialog>
+
+<script>
+
+(() => {
+  const wrap = document.getElementById('vidWrap');
+  const cards = [...document.querySelectorAll('.vw-card')];
+  const videos = cards.map(card => card.querySelector('video'));
+  const dots = [...document.querySelectorAll('[data-jump]')];
+  const counter = document.getElementById('vwCounter');
+  const modal = document.getElementById('reelModal');
+  const player = document.getElementById('reelModalVideo');
+  const rm = matchMedia('(prefers-reduced-motion:reduce)');
+  const mobile = matchMedia('(max-width:640px)');
+  const clamp = n => Math.max(0,Math.min(1,n));
+  const pad = n => String(n+1).padStart(2,'0');
+  let active = -1, modalIndex = 0, opener = null, queued = false;
+  videos.forEach(video => {
+    video.addEventListener('playing', () => video.classList.add('is-playing'));
+    ['pause','waiting','error','emptied'].forEach(event => video.addEventListener(event, () => video.classList.remove('is-playing')));
+  });
+  function preview(video, shouldPlay) {
+    if (!shouldPlay) {
+      video.classList.remove('is-playing');
+      if (!video.paused) video.pause();
+      if (video.hasAttribute('src')) { video.removeAttribute('src'); video.load(); }
+      return;
+    }
+    if (!video.hasAttribute('src')) { video.src = video.dataset.src; video.play().catch(() => {}); }
+    else if (video.paused) video.play().catch(() => {});
+  }
+  function paint() {
+    const rect = wrap.getBoundingClientRect(), vh = innerHeight;
+    const p = clamp(-rect.top / Math.max(1,rect.height-vh));
+    const position = p * (cards.length-1);
+    const index = Math.round(position);
+    const inView = rect.bottom > 0 && rect.top < vh && !modal.open && !document.hidden;
+    const next = position >= index ? index+1 : index-1;
+    cards.forEach((card, i) => {
+      const delta = i-position;
+      const distance = Math.abs(delta);
+      const visible = rm.matches ? i === index : distance < 2;
+      card.style.visibility = visible ? 'visible' : 'hidden';
+      card.style.opacity = visible ? String(Math.max(0,1-distance*.28)) : '0';
+      card.style.zIndex = String(100-Math.round(distance*30));
+      card.tabIndex = visible ? 0 : -1;
+      if (rm.matches) card.style.transform = 'translate(-50%,-50%)';
+      else {
+        const x = delta * innerWidth * (mobile.matches ? .19 : .24);
+        const y = -delta * vh * (mobile.matches ? .11 : .19);
+        const z = -distance * 260;
+        card.style.transform = 'translate(-50%,-50%) translate3d('+x+'px,'+y+'px,'+z+'px) rotateY('+(-delta*12)+'deg) rotateZ('+(-delta*9)+'deg) scale('+Math.max(.45,1-distance*.16)+')';
+      }
+      preview(videos[i], inView && !rm.matches && (i === index || i === next));
+    });
+    if (active !== index) {
+      active = index;
+      counter.textContent = pad(index)+' / 08';
+      dots.forEach((dot,i) => dot.setAttribute('aria-pressed',String(i===index)));
+    }
+  }
+  function schedule() {
+    if (queued) return;
+    queued = true; requestAnimationFrame(() => { queued = false; paint(); });
+  }
+  addEventListener('scroll',schedule,{passive:true});
+  addEventListener('resize',schedule,{passive:true});
+  document.addEventListener('visibilitychange',schedule);
+  dots.forEach((dot,i) => dot.addEventListener('click',() => {
+    const top = wrap.getBoundingClientRect().top + scrollY + (wrap.offsetHeight-innerHeight)*i/(cards.length-1);
+    window.scrollTo({top,behavior:rm.matches?'instant':'smooth'});
+  }));
+  function showReel(index) {
+    modalIndex = (index+cards.length)%cards.length;
+    const video = videos[modalIndex];
+    player.pause();
+    player.poster = video.poster;
+    player.src = video.dataset.src;
+    player.muted = false;
+    player.volume = 1;
+    document.getElementById('reelModalTitle').textContent = cards[modalIndex].querySelector('.vw-badge').textContent;
+    document.getElementById('reelModalCount').textContent = pad(modalIndex)+' / 08';
+    player.play().catch(() => {});
+  }
+  function openReel(index, button) {
+    opener = button;
+    modal.showModal();
+    document.body.style.overflow = 'hidden';
+    paint();
+    showReel(index);
+  }
+  function closeReel() { if (modal.open) modal.close(); }
+  modal.addEventListener('close',() => {
+    player.pause(); player.removeAttribute('src'); player.load();
+    document.body.style.overflow = '';
+    if (opener) opener.focus({preventScroll:true});
+    schedule();
+  });
+  modal.addEventListener('cancel',e => { e.preventDefault(); closeReel(); });
+  modal.addEventListener('click',e => { if (e.target === modal) closeReel(); });
+  modal.querySelector('.reel-close').addEventListener('click',closeReel);
+  document.getElementById('reelPrev').addEventListener('click',() => showReel(modalIndex-1));
+  document.getElementById('reelNext').addEventListener('click',() => showReel(modalIndex+1));
+  document.querySelectorAll('[data-reel]').forEach(button => button.addEventListener('click',() => openReel(Number(button.dataset.reel),button)));
+  paint();
+})();
+
+</script>
+</body>
+</html>

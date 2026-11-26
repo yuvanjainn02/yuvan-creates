@@ -1,0 +1,1 @@
+Unzip this folder. To preview all interactions locally, use a static web server in the folder (e.g. python3 -m http.server 8765), then visit http://localhost:8765. The WhatsApp number is a placeholder until business contact is confirmed; the site is not yet deployed.

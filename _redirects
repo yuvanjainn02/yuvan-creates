@@ -1,0 +1,15 @@
+# Pretty URLs -> clean static pages (Netlify / Cloudflare Pages)
+/                      /index.html             200
+/services              /services.html          200
+/web-design            /web-design.html        200
+/video-editing         /video-editing.html     200
+/content-strategy      /content-strategy.html  200
+/seo-geo               /seo-geo.html           200
+
+# Legacy .dc.html redirects
+/Home.dc.html            /index.html             301
+/Services.dc.html        /services.html          301
+/WebDesigning.dc.html    /web-design.html        301
+/VideoEditing.dc.html    /video-editing.html     301
+/ContentStrategy.dc.html /content-strategy.html  301
+/SeoGeo.dc.html          /seo-geo.html           301
